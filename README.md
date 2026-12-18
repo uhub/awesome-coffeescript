@@ -112,9 +112,9 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [zmaril/d3.js-boilerplate](https://github.com/zmaril/d3.js-boilerplate) - Boilerplate to help speed up d3.js development
 * [brikis98/node-backbone-skeleton](https://github.com/brikis98/node-backbone-skeleton) - A skeleton project for creating applications that use node.js server-side, backbone.js client-side, underscore.js templates, CoffeeScript as a JS pre-processor and Compass/SASS as a CSS pre-processor..
 * [systemseed/drupal_reactjs_boilerplate](https://github.com/systemseed/drupal_reactjs_boilerplate) - Docker based Drupal / React boilerplate with Unit / API / End-to-end test coverage examples.
-* [appleboy/html5-template-engine](https://github.com/appleboy/html5-template-engine) - html5 template engine with CoffeeScript, Compass, RequireJS.
 * [chaplinjs/chaplin-boilerplate](https://github.com/chaplinjs/chaplin-boilerplate) - Boilerplate application for the Chaplin.js library *(archived)*
 * [jeffling/angular-webpack-example](https://github.com/jeffling/angular-webpack-example) - This is sort of a shrine to what was cutting edge front-end in 2014. Simple template with webpack (run from gulp) that supports angular (from bower), with some common settings.
+* [appleboy/html5-template-engine](https://github.com/appleboy/html5-template-engine) - html5 template engine with CoffeeScript, Compass, RequireJS.
 * [minimal-xyz/minimal-webpack-nodejs-hmr](https://github.com/minimal-xyz/minimal-webpack-nodejs-hmr) - Webpack Backend HMR Demo
 * [roytruelove/angular-grunt-coffeescript](https://github.com/roytruelove/angular-grunt-coffeescript) - Seed project for large CoffeeScript AngularJS projects
 * [naoya/boilerplate](https://github.com/naoya/boilerplate) - Application boilerplate for something *(archived)*
@@ -132,14 +132,14 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [f/phaser-coffee-boilerplate](https://github.com/f/phaser-coffee-boilerplate) - Phaser CoffeeScript + Browserify + LiveReload Boilerplate
 * [nbartlomiej/coffee-guard-caat-jessie](https://github.com/nbartlomiej/coffee-guard-caat-jessie) - CAAT & CoffeeScript & Jessie & Guard application template
 * [maxatwork/expressjs_template](https://github.com/maxatwork/expressjs_template) - Node + ExpressJS + Coffeescript + Stylus + Twitter bootstrap + Jade + assets pipeline + Mocha + Should + Supertest project template.
+* [phenome/generator-lean-mean](https://github.com/phenome/generator-lean-mean) - Yeoman generator. MEAN stack. Coffeescript, Stylus, Jade, Gulp
 * [tomblomfield-zz/meteor-chat](https://github.com/tomblomfield-zz/meteor-chat) - Simple chat application using Meteor JS and Coffeescript
 * [huytd/coffee-now](https://github.com/huytd/coffee-now) - ☕ CoffeeScript Playground
-* [phenome/generator-lean-mean](https://github.com/phenome/generator-lean-mean) - Yeoman generator. MEAN stack. Coffeescript, Stylus, Jade, Gulp
 * [quartzmo/mocha-coffeescript-boilerplate](https://github.com/quartzmo/mocha-coffeescript-boilerplate) - A minimalistic template for starting a CoffeeScript project based on visionmedia/mocha tests
 * [tbeseda/angularjs-for-hipsters](https://github.com/tbeseda/angularjs-for-hipsters) - The AngularJS Todo app ported to CoffeeScript, Jade, and Stylus -- served with Express
-* [ozankasikci/generator-phaser-coffeescript-gulp](https://github.com/ozankasikci/generator-phaser-coffeescript-gulp) - A yeoman generator for developing games with Phaser framework using coffeescript and gulp. Browserifies, coffeeifies and live reloads using browser-sync.
 * [thibaultlaurens/mean.coffee](https://github.com/thibaultlaurens/mean.coffee) - coffeescript port of http://mean.io/
 * [coffee-js/vue-coffee-workflow](https://github.com/coffee-js/vue-coffee-workflow) - This project demonstrates writing Vue.js 2 in plain CoffeeScript.
+* [ozankasikci/generator-phaser-coffeescript-gulp](https://github.com/ozankasikci/generator-phaser-coffeescript-gulp) - A yeoman generator for developing games with Phaser framework using coffeescript and gulp. Browserifies, coffeeifies and live reloads using browser-sync.
 * [anfelor/TodoMVC-CoffeeScript-and-Vue.js](https://github.com/anfelor/TodoMVC-CoffeeScript-and-Vue.js) - A TodoMVC implementation based on the official example by Evan You - DEPRECATED based on Vue 1.0
 * [MaksJS/Namespace-in-CoffeeScript](https://github.com/MaksJS/Namespace-in-CoffeeScript) - pattern to simulate namespace in coffeescript
 * [bfontaine/Katas](https://github.com/bfontaine/Katas) - :coffee: 27 katas in 27 languages (not only CoffeeScript, GitHub!)
@@ -202,8 +202,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [logankoester/grunt-phonegap](https://github.com/logankoester/grunt-phonegap) - A Grunt plugin to provide local build tasks for Phonegap applications
 * [scalableminds/amd-optimize](https://github.com/scalableminds/amd-optimize) - An AMD (RequireJS) optimizer that's stream-friendly. Made for gulp. *(archived)*
 * [gulp-community/gulp-order](https://github.com/gulp-community/gulp-order) - This gulp plugin allows you to reorder a stream of files via globs.
-* [TrevorBurnham/Jitter](https://github.com/TrevorBurnham/Jitter) - A simple CoffeeScript compilation utility
 * [dsimard/grunt-angular-phonegap](https://github.com/dsimard/grunt-angular-phonegap) - Combine yeoman/generator-angular and phonegap
+* [TrevorBurnham/Jitter](https://github.com/TrevorBurnham/Jitter) - A simple CoffeeScript compilation utility
 * [geejs/gulp-tap](https://github.com/geejs/gulp-tap) - Easily tap into a gulp pipeline without creating a plugin.
 * [esamattis/piler](https://github.com/esamattis/piler) - Deprecated Asset Manager for Node.js *(archived)*
 * [anaisbetts/grunt-build-atom-shell](https://github.com/anaisbetts/grunt-build-atom-shell) - Grunt task to build Electron and rebuild node modules
@@ -216,9 +216,9 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [elidoran/cosmos-browserify](https://github.com/elidoran/cosmos-browserify) - Browserify npm modules for client side in Meteor packages *(archived)*
 * [sakejs/sake-core](https://github.com/sakejs/sake-core) - Sake's core interface.
 * [debrouwere/draughtsman](https://github.com/debrouwere/draughtsman) - Transparent compilation of templates and stylesheets for prototyping HTML interfaces. Also live reloading.
-* [ddollar/anvil](https://github.com/ddollar/anvil) - Generic build server *(archived)*
 * [zeekay/handroll](https://github.com/zeekay/handroll) - 🍣 Expertly rolled JavaScript. CLI + library for bundling JavaScript with Rollup.js
 * [benbria/browserify-transform-tools](https://github.com/benbria/browserify-transform-tools) - Utilities for writing browserify transforms.
+* [ddollar/anvil](https://github.com/ddollar/anvil) - Generic build server *(archived)*
 * [ricardobeat/cake-flour](https://github.com/ricardobeat/cake-flour) - Javascript build tools
 * [devongovett/importer](https://github.com/devongovett/importer) - Deprecated: File importing for CoffeeScript and JavaScript
 * [CedX/PhpMinifier.js](https://github.com/CedX/PhpMinifier.js) - Minify PHP source code by removing comments and whitespace.
@@ -229,7 +229,6 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [soulwire/Coffee-Percolator](https://github.com/soulwire/Coffee-Percolator) - Use import directives in CoffeeScript to manage dependancies with this tasty CakeFile
 * [thesunny/shampoo](https://github.com/thesunny/shampoo) - The ultimate browserify task. Watches files for changes. Uses a cache for super speed (instant builds). CoffeeScript supported out of box. Alias mappings. Shimming. Everything in one easy to use package.
 * [CaryLandholt/gulp-ng-classify](https://github.com/CaryLandholt/gulp-ng-classify) - Convert CoffeeScript classes to AngularJS modules with ng-classify
-* [marquee/proto](https://github.com/marquee/proto) - A front-end web prototyping tool, combining markup (jade), script (coffeescript/cjsx), and style (stylus), into a served single page on-the-fly.
 
 ### Package Management
 
@@ -282,14 +281,14 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [t9md/atom-vim-mode-plus](https://github.com/t9md/atom-vim-mode-plus) - vim-mode improved
 * [chinakids/atom-simplified-chinese-menu](https://github.com/chinakids/atom-simplified-chinese-menu) - Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化
 * [emmetio/emmet-atom](https://github.com/emmetio/emmet-atom) - Emmet support for Atom *(archived)*
-* [atom/tree-view](https://github.com/atom/tree-view) - 🌳 Explore and open project files in Atom *(archived)*
 * [jasongilman/proto-repl](https://github.com/jasongilman/proto-repl) - A Clojure Development Environment package for the Atom editor *(archived)*
+* [atom/tree-view](https://github.com/atom/tree-view) - 🌳 Explore and open project files in Atom *(archived)*
 * [carlosdcastillo/vim-mode](https://github.com/carlosdcastillo/vim-mode) - Experimental next generation vim support for atom. This project needs a new home! *(archived)*
 * [atom/highlights](https://github.com/atom/highlights) - Syntax highlighter *(archived)*
 * [abe33/atom-pigments](https://github.com/abe33/atom-pigments) - An Atom package to display colors in project and files.
 * [jeremyramin/terminal-plus](https://github.com/jeremyramin/terminal-plus) - A terminal package for Atom, complete with themes and more.
-* [orktes/atom-react](https://github.com/orktes/atom-react) - ReactJS Support for atom (syntax, snippets)
 * [gandm/language-babel](https://github.com/gandm/language-babel) - ES2017, flow, React JSX and GraphQL grammar and transpilation for ATOM
+* [orktes/atom-react](https://github.com/orktes/atom-react) - ReactJS Support for atom (syntax, snippets)
 * [SublimeText/CoffeeScript](https://github.com/SublimeText/CoffeeScript) - Syntax highlighting and checking, commands, shortcuts, snippets, watched compilation and more.
 * [blakeembrey/atom-dash](https://github.com/blakeembrey/atom-dash) - Dash documentation integration with Atom
 * [caiogondim/js-patterns-sublime-snippets](https://github.com/caiogondim/js-patterns-sublime-snippets) - :mortar_board: JavaScript Patterns snippets for Sublime Text
@@ -302,14 +301,14 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [thiagopnts/unregistered](https://github.com/thiagopnts/unregistered) - :registered: Best Atom plugin for sublime text users
 * [coolwanglu/neovim-e](https://github.com/coolwanglu/neovim-e) - Electron UI for Neovim
 * [Gert-dev/php-ide-serenata](https://github.com/Gert-dev/php-ide-serenata) - Atom IDE package that integrates the Serenata server to provide PHP code assistance
-* [autocomplete-python/autocomplete-python](https://github.com/autocomplete-python/autocomplete-python) - Jedi based Python autocomplete for Atom
 * [klorenz/atom-regex-railroad-diagrams](https://github.com/klorenz/atom-regex-railroad-diagrams) - display regex as railroad diagram, if cursor moves to it
+* [autocomplete-python/autocomplete-python](https://github.com/autocomplete-python/autocomplete-python) - Jedi based Python autocomplete for Atom
 * [thomaslindstrom/color-picker](https://github.com/thomaslindstrom/color-picker) - A color picker for the Atom Editor. Right click a color and select color picker to open it.
 * [yongkangchen/remote-sync](https://github.com/yongkangchen/remote-sync) - Upload your files to remote host after every change. Both SCP/SFTP and FTP are supported.
 * [bigfive/atom-sublime-select](https://github.com/bigfive/atom-sublime-select) - Enable 'sublime style' multiline selection boxes to Atom editor http://atom.io
 * [atom-archive/terminal](https://github.com/atom-archive/terminal) - Atom Terminal package - *not currently maintained* *(archived)*
-* [robinsloan/rnn-writer](https://github.com/robinsloan/rnn-writer) - Package for the Atom text editor that provides responsive, inline "autocomplete" powered by a recurrent neural network.
 * [avendael/atomic-emacs](https://github.com/avendael/atomic-emacs) - An atomic implementation of emacs keybindings for the Atom text editor.
+* [robinsloan/rnn-writer](https://github.com/robinsloan/rnn-writer) - Package for the Atom text editor that provides responsive, inline "autocomplete" powered by a recurrent neural network.
 * [JunoLab/uber-juno](https://github.com/JunoLab/uber-juno) - Installer package for the Juno IDE
 * [atom/language-javascript](https://github.com/atom/language-javascript) - JavaScript language package for Atom *(archived)*
 * [defunkt/Zen](https://github.com/defunkt/Zen) - Distraction free writing for Atom.
@@ -327,21 +326,21 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [jcouyang/glist](https://github.com/jcouyang/glist) - Taking notes with :octocat: Gist from Atom
 * [andischerer/atom-keyboard-localization](https://github.com/andischerer/atom-keyboard-localization) - [DEPRECATED] Keyboard localization package for non US-Keyboard Layouts
 * [Chris911/Ask-Stack-Atom](https://github.com/Chris911/Ask-Stack-Atom) - Ask Stack Overflow for Atom
-* [atom/language-php](https://github.com/atom/language-php) - PHP package for Atom *(archived)*
 * [DavidLGoldberg/jumpy](https://github.com/DavidLGoldberg/jumpy) - The fastest way to jump around files and across visible panes in Atom
+* [atom/language-php](https://github.com/atom/language-php) - PHP package for Atom *(archived)*
 * [atom/language-c](https://github.com/atom/language-c) - C support in Atom *(archived)*
 * [dundalek/atom-markdown-mindmap](https://github.com/dundalek/atom-markdown-mindmap) - Visualize markdown files as mindmaps in Atom editor
-* [atom/tabs](https://github.com/atom/tabs) - Tabs in Atom *(archived)*
 * [wavded/gedit-coffeescript](https://github.com/wavded/gedit-coffeescript) - gedit Syntax Highlighting for CoffeeScript files
 * [xndcn/symbols-tree-view](https://github.com/xndcn/symbols-tree-view) - A symbols view like taglist for Atom.io
+* [atom/tabs](https://github.com/atom/tabs) - Tabs in Atom *(archived)*
 * [edubkendo/atom-racer](https://github.com/edubkendo/atom-racer) - Intelligent code completion for Rust in the Atom Editor. Requires Racer.
 * [zargony/atom-language-rust](https://github.com/zargony/atom-language-rust) - Rust language support in Atom - LOOKING FOR MAINTAINER, see #144 *(archived)*
 * [MattFlower/organized](https://github.com/MattFlower/organized) - Outlining, scheduling, and todos inside of the Atom Editor
 * [atom/language-html](https://github.com/atom/language-html) - HTML package for Atom *(archived)*
 * [yasuyuky/autocomplete-clang](https://github.com/yasuyuky/autocomplete-clang) - *(archived)*
 * [atom/language-go](https://github.com/atom/language-go) - Go language package for Atom *(archived)*
-* [atom/atom-keymap](https://github.com/atom/atom-keymap) - Atom's selector-based keymap system *(archived)*
 * [skandasoft/browser-plus](https://github.com/skandasoft/browser-plus) - Browser For Atom
+* [atom/atom-keymap](https://github.com/atom/atom-keymap) - Atom's selector-based keymap system *(archived)*
 * [AtomLinter/linter-write-good](https://github.com/AtomLinter/linter-write-good) - An Atom linter interface for write-good. *(archived)*
 * [atom/language-gfm](https://github.com/atom/language-gfm) - GitHub Flavored Markdown in Atom *(archived)*
 * [mattberkowitz/autoclose-html](https://github.com/mattberkowitz/autoclose-html) - Autoclose html tags in atom
@@ -366,8 +365,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [abe33/atom-color-highlight](https://github.com/abe33/atom-color-highlight) - Highlights color declarations in files
 * [atom/autocomplete-emojis](https://github.com/atom/autocomplete-emojis) - autocomplete+ emoji autocompletion *(archived)*
 * [seongjaelee/nvatom](https://github.com/seongjaelee/nvatom) - nvatom (unpublished from atom.io)
-* [atom/notifications](https://github.com/atom/notifications) - User notifications *(archived)*
 * [atom-haskell/language-haskell](https://github.com/atom-haskell/language-haskell) - Haskell language support for Atom *(archived)*
+* [atom/notifications](https://github.com/atom/notifications) - User notifications *(archived)*
 * [mpeterson2/save-session](https://github.com/mpeterson2/save-session) - An Atom package to restore your session.
 * [sanusart/atom-wrap-in-tag](https://github.com/sanusart/atom-wrap-in-tag) - Simplest package for Atom editor that wraps HTML tag around selection
 * [satococoa/atom-rubymotion](https://github.com/satococoa/atom-rubymotion) - RubyMotion support in Atom
@@ -378,11 +377,11 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [guileen/terminal-status](https://github.com/guileen/terminal-status) - Atom terminal status
 * [ioquatix/script-runner](https://github.com/ioquatix/script-runner) - This package will run various script files inside of Atom. It currently supports JavaScript, CoffeeScript, Ruby, and Python. You can add more. *(archived)*
 * [misfo/jim](https://github.com/misfo/jim) - Vim mode for Ace (Github & Cloud9's editor)
-* [neil-lindquist/SLIMA](https://github.com/neil-lindquist/SLIMA) - Superior Lisp Interactive Mode for Pulsar
 * [atom-archive/autocomplete](https://github.com/atom-archive/autocomplete) - See https://github.com/atom/autocomplete-plus for the package currently bundled with Atom *(archived)*
 * [atom/atom-space-pen-views](https://github.com/atom/atom-space-pen-views) - Atom SpacePen views that previously lived in core. *(archived)*
 * [atom/language-java](https://github.com/atom/language-java) - Java package for Atom *(archived)*
 * [edubkendo/atom-elm](https://github.com/edubkendo/atom-elm) - An atom package providing syntax highlighting and snippets for the Elm language.
+* [neil-lindquist/SLIMA](https://github.com/neil-lindquist/SLIMA) - Superior Lisp Interactive Mode for Pulsar
 * [atom/language-coffee-script](https://github.com/atom/language-coffee-script) - CoffeeScript support in Atom *(archived)*
 * [caiogondim/js-console-sublime-snippets](https://github.com/caiogondim/js-console-sublime-snippets) - :computer: JavaScript and CoffeeScript Console snippets
 * [execjosh/atom-file-types](https://github.com/execjosh/atom-file-types) - Specify additional file types for languages. *(archived)*
@@ -557,8 +556,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [JohnyDays/react-credit-card](https://github.com/JohnyDays/react-credit-card) - React port of the display part of Card by @jessepollak
 * [mreq/slick-lightbox](https://github.com/mreq/slick-lightbox) - A lightbox wrapper for Ken's amazing slick carousel. *(archived)*
 * [chriscamargo/framer-viewNavigationController](https://github.com/chriscamargo/framer-viewNavigationController) - A simple controller for FramerJS that allows you to transition between views with just a couple lines of code.
-* [hakanersu/AmaranJS](https://github.com/hakanersu/AmaranJS) - Nice, sleek and stylish notifications.
 * [paulpflug/vue-mixins](https://github.com/paulpflug/vue-mixins) - A collection of mixins in vue
+* [hakanersu/AmaranJS](https://github.com/hakanersu/AmaranJS) - Nice, sleek and stylish notifications.
 * [straydogstudio/film_roll](https://github.com/straydogstudio/film_roll) - A lightweight jQuery carousel that centers one item at a time on the page.
 * [ManuelDeLeon/viewmodel](https://github.com/ManuelDeLeon/viewmodel) - MVVM for Meteor
 * [thenikso/angular-flexslider](https://github.com/thenikso/angular-flexslider) - AngularJS directive to use Woothemes' FlexSlider jQuery plugin.
@@ -568,12 +567,12 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [pongstr/pongstgrm](https://github.com/pongstr/pongstgrm) - jquery plugin that displays your instagram media to your web page *(archived)*
 * [akatov/angular-contenteditable](https://github.com/akatov/angular-contenteditable) - angular model for the "contenteditable" attribute *(archived)*
 * [florianguenther/zui53](https://github.com/florianguenther/zui53) - ZUI53 is a JavaScript Library to create powerfull webbased Zoomable User Interfaces (ZUIs) with new technologies like HTML5 and CSS3.
-* [joshpuckett/FramerModules](https://github.com/joshpuckett/FramerModules) - Modules that extend Framer.js
 * [balena-io/triangular.js](https://github.com/balena-io/triangular.js) - A natural fusion between d3 and angular.js. See http://alexandros.resin.io/angular-d3-svg/ for more information *(archived)*
+* [joshpuckett/FramerModules](https://github.com/joshpuckett/FramerModules) - Modules that extend Framer.js
 * [johnnyfreeman/revolver](https://github.com/johnnyfreeman/revolver) - A javascript library for building your own content slider. *(archived)*
 * [ro31337/jquery.ns-autogrow](https://github.com/ro31337/jquery.ns-autogrow) - Automatically adjust textarea width/height based on user input. Non-sucking version.
-* [paulpflug/vue-materialize](https://github.com/paulpflug/vue-materialize) - materialize - done in vue
 * [craigspaeth/jquery.fillwidth](https://github.com/craigspaeth/jquery.fillwidth) - Line up images to the edge of their container (like google images) without cropping
+* [paulpflug/vue-materialize](https://github.com/paulpflug/vue-materialize) - materialize - done in vue
 * [72/lottie-framer](https://github.com/72/lottie-framer) - A Framer module that uses AirBnb's Lottie-Web to render animations exported from After Effects (JSON files)
 * [kelp404/angular-validator](https://github.com/kelp404/angular-validator) - AngularJS form validation.
 * [gre/deprecated-flexible-nav](https://github.com/gre/deprecated-flexible-nav) - NOT MAINTAINED – Improve your navigation experience - this jQuery lib improves a webpage navigation and helps to visualize different sections. of a document, an article,.. any web page. *(archived)*
@@ -586,8 +585,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [KyleAMathews/react-sparkline](https://github.com/KyleAMathews/react-sparkline) - React component for rendering simple sparklines
 * [bugsnag/chromatic-sass](https://github.com/bugsnag/chromatic-sass) - Advanced color manipulation for node sass
 * [benjamindenboer/FramerInput](https://github.com/benjamindenboer/FramerInput) - Design with Inputs in Framer.
-* [dmotz/hexaflip](https://github.com/dmotz/hexaflip) - 🧊 Visualizes arrays as cube interfaces
 * [lauripiispanen/angular-bacon](https://github.com/lauripiispanen/angular-bacon) - Angular-bacon.js bindings
+* [dmotz/hexaflip](https://github.com/dmotz/hexaflip) - 🧊 Visualizes arrays as cube interfaces
 * [ffissore/presentz.js](https://github.com/ffissore/presentz.js) - A js library to show synchronized video and slides presentations, powering presentz.org *(archived)*
 * [slitrobo/framer-path](https://github.com/slitrobo/framer-path) - Create custom svg shapes and animate each point individually in Framer JS.
 * [fraserxu/ionic-rating](https://github.com/fraserxu/ionic-rating) - An angularjs directive that take care of visualising a star rating bar
@@ -597,31 +596,29 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [hzdg/gsap-react-plugin](https://github.com/hzdg/gsap-react-plugin) - A GSAP plugin for tweening React.js component state.
 * [knu/noreferrer](https://github.com/knu/noreferrer) - Cross-browser support for HTML5's noreferrer link type.
 * [crashlytics/backbone.statemanager](https://github.com/crashlytics/backbone.statemanager) - Backbone module for adding states to objects *(archived)*
-* [ghepting/jquery-responsive-text](https://github.com/ghepting/jquery-responsive-text) - Make your text sizing responsive! *(archived)*
 * [dmotz/maskew](https://github.com/dmotz/maskew) - ▰ Add some diagonal rhythm to your elements
 * [KyleAMathews/react-markdown-textarea](https://github.com/KyleAMathews/react-markdown-textarea) - Component for React to create textareas for entering Markdown with built-in preview inspired by Github's design
 * [steveruizok/gotcha](https://github.com/steveruizok/gotcha) - Turn your Framer prototype into its own live developer spec.
 * [der-lukas/framer-Symbols](https://github.com/der-lukas/framer-Symbols) - Create symbols in Framer
 * [koding/kd](https://github.com/koding/kd) - UI Framework for web applications. *(archived)*
-* [entroform/stack-up.js](https://github.com/entroform/stack-up.js) - Create fixed width, variable height grid layouts.
 * [KyleAMathews/react-micro-bar-chart](https://github.com/KyleAMathews/react-micro-bar-chart) - React component for micro bar-charts rendered with D3
 * [ROMB/jquery-dialogextend](https://github.com/ROMB/jquery-dialogextend) - jQuery DialogExtend Plugin - Maximize and Minimize Buttons for UI Dialog
-* [Shopify/twine](https://github.com/Shopify/twine) - Twine is a minimalistic two-way binding system
+* [Shopify/twine](https://github.com/Shopify/twine) - Twine is a minimalistic two-way binding system *(archived)*
 * [adamalbrecht/ngModal](https://github.com/adamalbrecht/ngModal) - Very basic modal dialog directive for Angular.js *(archived)*
 * [avocode/react-universal-router](https://github.com/avocode/react-universal-router) - React router for your web, electron or nw.js app.
 * [ivirabyan/jquery-mentions](https://github.com/ivirabyan/jquery-mentions) - Adds mentioning support to your text fields.
-* [magoosh/jquery-infinite-pages](https://github.com/magoosh/jquery-infinite-pages) - Simple infinitely scrolling pages for jQuery, gemified for Rails *(archived)*
 * [hzdg/react-google-analytics](https://github.com/hzdg/react-google-analytics) - Google analytics component
 * [jaicab/Paraxify.js](https://github.com/jaicab/Paraxify.js) - Progressive enhancement on parallax inspired by Spotify's
+* [magoosh/jquery-infinite-pages](https://github.com/magoosh/jquery-infinite-pages) - Simple infinitely scrolling pages for jQuery, gemified for Rails *(archived)*
 * [datapimp/luca](https://github.com/datapimp/luca) - A UI / Component Framework and Application Architecture for Backbone.js which uses twitter's bootstrap for styling
 * [72/StickyHeaders-for-Framer](https://github.com/72/StickyHeaders-for-Framer) - A module to create scroll components with sticky headers in Framer.
 * [andreypopp/backbone.projections](https://github.com/andreypopp/backbone.projections) - backbone.projections is a set of projections for Backbone.Collection
 * [KyleAMathews/react-retina-image](https://github.com/KyleAMathews/react-retina-image) - React component for serving high-resolution images to devices with retina displays
 * [brandly/angular-adaptive-backgrounds](https://github.com/brandly/angular-adaptive-backgrounds) - :sunrise_over_mountains: Surround a picture with its dominant color using a simple directive
 * [plapier/domflags-extension](https://github.com/plapier/domflags-extension) - A chrome extension to bookmark deeply nested DOM elements
+* [maccman/wysiwyg](https://github.com/maccman/wysiwyg)
 * [TurkServer/meteor-tutorials](https://github.com/TurkServer/meteor-tutorials) - Create super cool animated tutorials for your Meteor app.
 * [joshmtucker/OrientationEvents](https://github.com/joshmtucker/OrientationEvents) - Module for Framer Studio to handle device orientation events.
-* [maccman/wysiwyg](https://github.com/maccman/wysiwyg)
 * [SE7ENSKY/group-css-media-queries](https://github.com/SE7ENSKY/group-css-media-queries) - CSS postprocessing: group media queries. Useful for postprocessing preprocessed CSS files.
 * [stakes/fluid-framer](https://github.com/stakes/fluid-framer) - Adds ability to dynamically scale and float elements in the browser window to Framer.js Layers.
 * [etiennetalbot/responsImg](https://github.com/etiennetalbot/responsImg) - jQuery plugin to make images load the smallest possible version of itself required for the current viewport size. See it as media queries for img tags.
@@ -642,36 +639,36 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [markbates/jquery-bootstrap-pagination](https://github.com/markbates/jquery-bootstrap-pagination)
 * [KyleAMathews/react-component-gallery](https://github.com/KyleAMathews/react-component-gallery) - React component for creating an evenly spaced gallery of children components
 * [MSchmidt/jquery-fullsizable](https://github.com/MSchmidt/jquery-fullsizable) - Take advantage of full available browser space to display images!
-* [ServusJon/SVGCircle-Module-for-FramerJS](https://github.com/ServusJon/SVGCircle-Module-for-FramerJS) - Animate Circles (Strokes) easily.
 * [amccollum/sel](https://github.com/amccollum/sel) - Sel is a tiny selector engine that has all of the power of Sizzle in about half the code size.
+* [ServusJon/SVGCircle-Module-for-FramerJS](https://github.com/ServusJon/SVGCircle-Module-for-FramerJS) - Animate Circles (Strokes) easily.
 * [bevry-archive/html5edit](https://github.com/bevry-archive/html5edit) - Lightweight R&D project surrounding HTML5's contenteditable feature *(archived)*
 * [parrotjs/parrotjs](https://github.com/parrotjs/parrotjs) - Browser features today. High-level wrapper for browser features.
 * [jsdf/react-layout](https://github.com/jsdf/react-layout) - Dynamic subview layout for React
 * [mycolorway/simple-uploader](https://github.com/mycolorway/simple-uploader) - A HTML5 upload component without UI
 * [jawj/github-widget](https://github.com/jawj/github-widget) - Simple script to display own GitHub projects on a webpage, ordered by number of watchers
 * [monterail/angular-mighty-datepicker](https://github.com/monterail/angular-mighty-datepicker) - *(archived)*
-* [nataliemarleny/Casing](https://github.com/nataliemarleny/Casing) - The UI Framework for Framer Classic. Manages data, components and views *(archived)*
 * [RStankov/backbone-bind-to](https://github.com/RStankov/backbone-bind-to) - Backbone.js extension for automatic binding and unbinding of model events to views. *(archived)*
+* [nataliemarleny/Casing](https://github.com/nataliemarleny/Casing) - The UI Framework for Framer Classic. Manages data, components and views *(archived)*
 * [SimeonC/ngRepeatReorder](https://github.com/SimeonC/ngRepeatReorder) - *(archived)*
 * [ccorcos/meteor-transitioner](https://github.com/ccorcos/meteor-transitioner) - Meteor page transitions integrated with Iron Router.
-* [CityBaseInc/formrenderer-base](https://github.com/CityBaseInc/formrenderer-base) - Screendoor's client-side form rendering code.
 * [philschatz/css-polyfills.js](https://github.com/philschatz/css-polyfills.js) - :art: Define more with CSS!
 * [RStankov/backbone-handlebars](https://github.com/RStankov/backbone-handlebars) - Mixing Backbone and Handlebars *(archived)*
 * [acdlite/jquery.sidenotes](https://github.com/acdlite/jquery.sidenotes) - Transform Markdown footnotes into superpowered sidenotes
+* [CityBaseInc/formrenderer-base](https://github.com/CityBaseInc/formrenderer-base) - Screendoor's client-side form rendering code.
 * [vue-comps/vue-icons](https://github.com/vue-comps/vue-icons) - webpack based - load only what you need - svg inline icons
+* [soyjavi/hamsa](https://github.com/soyjavi/hamsa) - A dead simple, data-binding & observable model.
 * [stakes/Framer-VideoPlayer](https://github.com/stakes/Framer-VideoPlayer) - A video player module for Framer Studio and Framer.js.
 * [ryhan/guides.js](https://github.com/ryhan/guides.js) - When designing and developing for the web, it's sometimes difficult to follow baselines and precisely align content. Instead of guessing, use guides.js overlay a grid over you HTML while you're working so that you can visually check that everything is aligned perfectly.
-* [soyjavi/hamsa](https://github.com/soyjavi/hamsa) - A dead simple, data-binding & observable model.
 * [LinkedInAttic/Backbone.TableView](https://github.com/LinkedInAttic/Backbone.TableView) - Backbone View to render collections as tables
 * [dmackerman/angular-better-placeholders](https://github.com/dmackerman/angular-better-placeholders) - Angular directive for enhanced placeholders that easily integrate with Bootstrap form fields.
 * [icebreaker/proudify](https://github.com/icebreaker/proudify) - jQuery plugin to display your GitHub projects and Coderwall badges
 * [teijo/jquery-group](https://github.com/teijo/jquery-group) - Group stage component for tournament play
 * [monterail/angular-date-range-picker](https://github.com/monterail/angular-date-range-picker) - Pure Angular date range picker, no jQuery *(archived)*
-* [manuel-schoebel/wait-on-lib](https://github.com/manuel-schoebel/wait-on-lib) - Use Iron-Router waitOn to load external javascript libraries
 * [hull/hull-js](https://github.com/hull/hull-js) - The hull.js browser library
+* [manuel-schoebel/wait-on-lib](https://github.com/manuel-schoebel/wait-on-lib) - Use Iron-Router waitOn to load external javascript libraries
+* [podlove/podlove-subscribe-button](https://github.com/podlove/podlove-subscribe-button) - Universal button to subscribe to buttons in the desired podcast client or player website
 * [aron/annotator.touch.js](https://github.com/aron/annotator.touch.js) - Touch device support for Annotator
 * [ialpert/gridy.js](https://github.com/ialpert/gridy.js) - Gridy.js is a library that can be used in SmartTV's apps. You can use it for carousels, grids, and sliders
-* [podlove/podlove-subscribe-button](https://github.com/podlove/podlove-subscribe-button) - Universal button to subscribe to buttons in the desired podcast client or player website
 * [joushx/jQuery.EAN13](https://github.com/joushx/jQuery.EAN13) - A jQuery & plain JavaScript library for generating EAN13-barcodes
 * [bih/jquery.markdown.js](https://github.com/bih/jquery.markdown.js) - A WYSIWYG Markdown editor built as a jQuery plugin (written in CoffeeScript + SASS). *(archived)*
 * [jimjeffers/Easie](https://github.com/jimjeffers/Easie) - Robert Penner's easing equations converted to coffeescript.
@@ -679,10 +676,11 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [atom/reactionary](https://github.com/atom/reactionary) - Basic helpers for building React DOM nodes in CoffeeScript. *(archived)*
 * [kalasjocke/react-coffee-elements](https://github.com/kalasjocke/react-coffee-elements) - Compact React element syntax when using CoffeeScript.
 * [snd/react-kup](https://github.com/snd/react-kup) - react-kup is a simple, nonintrusive alternative to JSX for coffeescript *(archived)*
-* [elucidata/react-coffee](https://github.com/elucidata/react-coffee) - Build React components using natural CoffeeScript syntax.
 * [ccorcos/meteor-reactive-css](https://github.com/ccorcos/meteor-reactive-css) - Define reactive CSS rules in Javascript or (preferably) Coffeescript.
+* [elucidata/react-coffee](https://github.com/elucidata/react-coffee) - Build React components using natural CoffeeScript syntax.
 * [jsdf/flux-coffee](https://github.com/jsdf/flux-coffee) - Implements Facebook's Flux pattern in CoffeeScript
 * [leifcr/jquery-csswatch](https://github.com/leifcr/jquery-csswatch) - A CSS Watcher plugin for jquery (Written in CoffeeScript)
+* [ghepting/jquery-responsive-text](https://github.com/ghepting/jquery-responsive-text) - Make your text sizing responsive!
 
 ### Web Servers and Proxies
 
@@ -728,8 +726,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [vidigami/backbone-orm](https://github.com/vidigami/backbone-orm) - A polystore ORM for Node.js and the browser
 * [marckrenn/framer-Firebase](https://github.com/marckrenn/framer-Firebase) - The Firebase module allows your Framer prototype to load, save and sync data effortlessly between multiple sessions and devices.
 * [wspringer/angular-pouchdb](https://github.com/wspringer/angular-pouchdb) - Angular wrapper for PouchDB, making sure that callbacks are called within $rootScope.$apply(), and using $q promises instead of callbacks. On top of that, it supports an `ng-repeat`-alike directive for traversing the contents of your database.
-* [victorquinn/dynasty](https://github.com/victorquinn/dynasty) - Dynasty - Promise-based, clean DynamoDB API
 * [vsivsi/meteor-file-collection](https://github.com/vsivsi/meteor-file-collection) - Extends Meteor Collections to handle file data using MongoDB gridFS.
+* [victorquinn/dynasty](https://github.com/victorquinn/dynasty) - Dynasty - Promise-based, clean DynamoDB API
 * [ccorcos/meteor-any-db](https://github.com/ccorcos/meteor-any-db) - A database API for Meteor
 * [yang/rel](https://github.com/yang/rel) - Arel ported to node js — with some changes *(archived)*
 * [nicklandgrebe/active-resource.js](https://github.com/nicklandgrebe/active-resource.js) - ActiveResource.js - API resource relational mapping in JavaScript
@@ -847,7 +845,7 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [foxdog-studios/meteor-webrtc](https://github.com/foxdog-studios/meteor-webrtc) - WebRTC signalling for Meteor
 * [ppmathis/sync.io](https://github.com/ppmathis/sync.io) - Open-source BitTorrent Sync tracker and relay server which features a web status page.
 * [jacobrask/node-upnp-device](https://github.com/jacobrask/node-upnp-device) - Create UPnP devices in Node.js (experimental)
-* [cmp-202/ssh2shell](https://github.com/cmp-202/ssh2shell) - Wrapper class for Node.js ssh2 shell command for running multiple commands
+* [cmp-202/ssh2shell](https://github.com/cmp-202/ssh2shell) - Run multiple sequential commands in an SSH shell session, handle responses, and tunnel through to other hosts with ssh2.
 * [7anshuai/masq](https://github.com/7anshuai/masq) - Simple local DNS server for using *.dev domains
 * [Quobis/QoffeeSIP](https://github.com/Quobis/QoffeeSIP) - QoffeeSIP is a complete Javascript SIP stack that can be used in a website to exploit all the multimedia capabilities of WebRTC technology. Instead of using pure Javascript, QoffeeSIP has been coded with CoffeeScript so you can easily modify it to suit your needs. *(archived)*
 
@@ -915,7 +913,6 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [spsdco/notes](https://github.com/spsdco/notes) - Awesome note taking.
 * [meltingice/CoffeeDrop](https://github.com/meltingice/CoffeeDrop) - CoffeeDrop is an open-source, roll your own, Dropbox-like clone written in CoffeeScript. Currently not working and under heavy development.
 * [AriaMinaei/Griddify](https://github.com/AriaMinaei/Griddify) - A tiny Photoshop panel to make guides and grids
-* [Illyism/musicplayer.io](https://github.com/Illyism/musicplayer.io) - :musical_note: A free and open-source streaming music web player using data from Reddit
 * [cben/mathdown](https://github.com/cben/mathdown) - Collaborative markdown with math
 * [qq99/echoplexus](https://github.com/qq99/echoplexus) - Socket.io powered chat, JavaScript REPL, whiteboard, and WebRTC calls
 * [felixhageloh/uebersicht-widgets](https://github.com/felixhageloh/uebersicht-widgets) - A collection of community widgets for Übersicht
@@ -928,8 +925,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [edemaine/coauthor](https://github.com/edemaine/coauthor) - Coauthor supercollaboration/discussion forum
 * [peerlibrary/peerlibrary](https://github.com/peerlibrary/peerlibrary) - Facilitating the global conversation on academic literature
 * [xuender/cm](https://github.com/xuender/cm) - Google Chrome extension ContextMenus
-* [k2nr/ViChrome](https://github.com/k2nr/ViChrome) - vi like key binds for Google Chrome
 * [edemaine/cocreate](https://github.com/edemaine/cocreate) - Cocreate Shared Whiteboard/Drawing
+* [k2nr/ViChrome](https://github.com/k2nr/ViChrome) - vi like key binds for Google Chrome
 * [bkeepers/github-notifications](https://github.com/bkeepers/github-notifications) - A client for reading GitHub notifications *(archived)*
 * [jdleesmiller/jotgit](https://github.com/jdleesmiller/jotgit) - Git-backed real time collaborative editor built with meteor.
 * [revir/FairyDict](https://github.com/revir/FairyDict) - FairyDict, a dictionary, a chrome extension
@@ -941,9 +938,9 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [layerssss/manager-for-upyun](https://github.com/layerssss/manager-for-upyun) - 又拍云资源管理器
 * [chuangbo/meteor-bbs](https://github.com/chuangbo/meteor-bbs) - A Clone of Project Babel 3 in Meteor *(archived)*
 * [STRd6/pixel-editor](https://github.com/STRd6/pixel-editor) - It edits pixels
+* [sn-o-w/ZeroOmega](https://github.com/sn-o-w/ZeroOmega)
 * [HubSpot/facewall](https://github.com/HubSpot/facewall) - Grid visualization of Gravatars for an organization *(archived)*
 * [lucaspiller/shortly](https://github.com/lucaspiller/shortly) - Shortly: a Serverless Pastebin Service - All Data is Stored in the URL
-* [sn-o-w/ZeroOmega](https://github.com/sn-o-w/ZeroOmega)
 * [yui540/toa](https://github.com/yui540/toa) - シンプルで可愛いミュージックプレイヤー「兎亜」 *(archived)*
 * [zixaphir/appchan-x](https://github.com/zixaphir/appchan-x) - The most comprehensive, feature filled 4chan userscript.
 * [marekhrabe/messenger](https://github.com/marekhrabe/messenger) - Unofficial Facebook Mesenger for Mac *(archived)*
@@ -952,8 +949,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [bitoiu/github-red-alert](https://github.com/bitoiu/github-red-alert) - Changes the GitHub notification icon to red if you have unread participating notifications.
 * [rizzoma/rizzoma](https://github.com/rizzoma/rizzoma) - Code that powers Rizzoma collaboration platform
 * [oott123/Slash](https://github.com/oott123/Slash) - Read your documents cross platform.
-* [yui540/wakaba](https://github.com/yui540/wakaba) - PC画面上にコメントが流せるデスクトップアプリ「若葉」
 * [janraasch/tab-ahead](https://github.com/janraasch/tab-ahead) - Web Browser Extension that helps you to quickly find open tabs by title and URL.
+* [yui540/wakaba](https://github.com/yui540/wakaba) - PC画面上にコメントが流せるデスクトップアプリ「若葉」
 * [iv-one/coursera-downloader](https://github.com/iv-one/coursera-downloader) - Coursera Videos Downloader Chrome Plugin *(archived)*
 * [michaelvillar/photoslog](https://github.com/michaelvillar/photoslog) - A simple page to show a log of your photos.
 * [greneholt/youtube5](https://github.com/greneholt/youtube5) - Safari extension that converts YouTube videos on any site into HTML5 video tags
@@ -964,8 +961,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [butterproject/butter-desktop-angular](https://github.com/butterproject/butter-desktop-angular) - Angular version of butter-desktop
 * [opinsys/walma](https://github.com/opinsys/walma) - Collaborative Whiteboard *(archived)*
 * [subvisual/tripl.it](https://github.com/subvisual/tripl.it) - A mobile application for sharing trip expenses with friends. Made with Meteor. *(archived)*
-* [mr-mig/webbooost](https://github.com/mr-mig/webbooost) - Chrome extension for faster web browsing.
 * [tent/tent-status](https://github.com/tent/tent-status) - Microblogging powered by Tent *(archived)*
+* [mr-mig/webbooost](https://github.com/mr-mig/webbooost) - Chrome extension for faster web browsing.
 * [oliversong/fortnight](https://github.com/oliversong/fortnight) - A scoped, heatmapping, load-balancing todo list.
 * [blahsd/supernerd.widget](https://github.com/blahsd/supernerd.widget) - Extensible, customisable, menubar replacement Ubersicht widget.
 * [hashify/hashify.me](https://github.com/hashify/hashify.me) - Store entire documents in URLs
@@ -996,9 +993,9 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [jawj/pigeonsim](https://github.com/jawj/pigeonsim) - Fly! Courtesy of this small project linking Kinect -> OpenNI -> Processing -> WebSockets -> CoffeeScript -> Google Earth API
 * [koostudios/kel](https://github.com/koostudios/kel) - A ridiculously simple markdown file-based website system built on Express, CoffeeScript and NodeJS
 * [andrewminer/crafting-guide](https://github.com/andrewminer/crafting-guide) - The ultimate step-by-step guide to make anything in Minecraft
+* [Illyism/musicplayer.io](https://github.com/Illyism/musicplayer.io) - :musical_note: A free and open-source streaming music web player using data from Reddit
 * [markuso/kleks](https://github.com/markuso/kleks) - Kleks - Pure CouchDB based CMS as a Couch App using Kanso with CoffeeScript and Stylus. Supports multi-site setup and Markdown authoring.
 * [yui540/satella.io](https://github.com/yui540/satella.io) - イラストに「命」を吹き込むソフトウェア
-* [yui540/Shuvi](https://github.com/yui540/Shuvi) - フレームレスなYouTubeプレイヤー「Shuvi」
 
 ## Graphics and Media
 
@@ -1013,12 +1010,11 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [GraphAlchemist/Alchemy](https://github.com/GraphAlchemist/Alchemy)
 * [c0bra/color-scheme-js](https://github.com/c0bra/color-scheme-js) - Generate pleasant color schemes in JavaScript
 * [tmtk75/jumly](https://github.com/tmtk75/jumly) - Rendering engine for UML diagrams in JavaScript *(archived)*
-* [mobomo/sketch.js](https://github.com/mobomo/sketch.js) - A jQuery plugin for dead simple Canvas-based drawing.
 * [edvakf/MMD.js](https://github.com/edvakf/MMD.js) - MikuMikuDance on WebGL
 * [fw42/honeymap](https://github.com/fw42/honeymap) - Real-time websocket stream of GPS events on a fancy SVG world map
 * [jonastreub/VRComponent](https://github.com/jonastreub/VRComponent) - A virtual reality component for Framer.
-* [sshirokov/ThreeBSP](https://github.com/sshirokov/ThreeBSP) - CSG with Three.js geometries
 * [judnich/Kosmos](https://github.com/judnich/Kosmos) - A virtual 3D universe in your web browser.
+* [sshirokov/ThreeBSP](https://github.com/sshirokov/ThreeBSP) - CSG with Three.js geometries
 * [dbushong/shaky](https://github.com/dbushong/shaky) - Converted dart shaky boxes demo to coffeescript
 * [soulwire/Plasmatic-Isosurface](https://github.com/soulwire/Plasmatic-Isosurface) - A 2 dimensional plasma simulation running on the GPU, written in GLSL and CoffeeScript and rendered with WebGL.
 * [ndrwhr/tumbler](https://github.com/ndrwhr/tumbler) - A simple physics simulation/meditation/relaxation experiment.
@@ -1070,12 +1066,12 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [webcast/webcaster](https://github.com/webcast/webcaster) - Client for the webcast websocket protocol.
 * [benjamindenboer/Framer-AudioPlayer](https://github.com/benjamindenboer/Framer-AudioPlayer) - AudioPlayer Module for Framer. See the new, Design-compatible Audio module here: https://github.com/benjamindenboer/FramerAudio
 * [wit-ai/microphone](https://github.com/wit-ai/microphone) - Microphone in the browser using WebRTC and WebSockets *(archived)*
-* [crispymtn/crispyfi](https://github.com/crispymtn/crispyfi) - Makes music. Loud. https://www.crispymtn.com/stories/let-the-music-play *(archived)*
 * [alpacaaa/max4node](https://github.com/alpacaaa/max4node) - Control Ableton Live through Node.js. Yes, holy shit.
-* [1j01/wavey](https://github.com/1j01/wavey) - An HTML5 online audio editor (BUGGY and not in development)
+* [crispymtn/crispyfi](https://github.com/crispymtn/crispyfi) - Makes music. Loud. https://www.crispymtn.com/stories/let-the-music-play *(archived)*
 * [rorhug/ng-drum](https://github.com/rorhug/ng-drum) - AngularJS drum machine
-* [halfbyte/liv3c0der](https://github.com/halfbyte/liv3c0der) - liv3c0der lives! see halfbyte/liv3c0der-mk2 *(archived)*
+* [1j01/wavey](https://github.com/1j01/wavey) - An HTML5 online audio editor (BUGGY and not in development)
 * [bjjb/chromaprint.js](https://github.com/bjjb/chromaprint.js) - A JavaScript implementation of AcoustID Chromaprint
+* [halfbyte/liv3c0der](https://github.com/halfbyte/liv3c0der) - liv3c0der lives! see halfbyte/liv3c0der-mk2 *(archived)*
 * [0xfe/fretboard](https://github.com/0xfe/fretboard) - Vex Fretboard as seen on my.vexflow.com.
 * [arximboldi/mixco](https://github.com/arximboldi/mixco) - Mixco is a framework for creating hardware controller scripts for the amazing Mixxx DJ software
 
@@ -1230,8 +1226,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [notslang/tidy-markdown](https://github.com/notslang/tidy-markdown) - Beautify Markdown, fixing formatting mistakes and standardizing syntax
 * [dylandy/tobopomo.js](https://github.com/dylandy/tobopomo.js) - A simple and easy plugin for convert string to Bopomo script and Chinese Characters.
 * [nok/markdown-toc](https://github.com/nok/markdown-toc) - Generate and update magically a table of contents based on the headlines of a parsed markdown file. *(archived)*
-* [4vanger/angular-l10n](https://github.com/4vanger/angular-l10n) - L10n module for Angular.js
 * [mroth/emoji-data-js](https://github.com/mroth/emoji-data-js) - :sunglasses: Emoji encoding swiss army knife for NodeJS *(archived)*
+* [4vanger/angular-l10n](https://github.com/4vanger/angular-l10n) - L10n module for Angular.js
 * [notduncansmith/animal-namer](https://github.com/notduncansmith/animal-namer) - Generate alliterative animal usernames
 * [roddeh/i18njs](https://github.com/roddeh/i18njs) - Internationalisation library for JS projects
 * [alecperkins/active-markdown](https://github.com/alecperkins/active-markdown) - A tool for creating Markdown-sourced reactive documents. Literate CoffeeScript meets Tangle.
@@ -1247,8 +1243,8 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 ### Date and Time
 
 * [icambron/twix.js](https://github.com/icambron/twix.js) - :hourglass::left_right_arrow: A date range plugin for moment.js
-* [icambron/moment-countdown](https://github.com/icambron/moment-countdown) - Use Countdown.js from Moment.js
 * [myrne/performance-now](https://github.com/myrne/performance-now) - Implements performance.now (based on process.hrtime).
+* [icambron/moment-countdown](https://github.com/icambron/moment-countdown) - Use Countdown.js from Moment.js
 * [hijonathan/moment.twitter](https://github.com/hijonathan/moment.twitter) - A Twitter-like date formatter for moment.js
 * [OutlawAndy/relativeDate](https://github.com/OutlawAndy/relativeDate) - Angular.js service providing auto-updating, relative time labels like "about 1 minute ago"
 * [davidchambers/an.hour.ago](https://github.com/davidchambers/an.hour.ago) - A small utility which enables wonderfully expressive date and time manipulation in JavaScript
@@ -1279,9 +1275,9 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [hubot-archive/hubot-business-cat](https://github.com/hubot-archive/hubot-business-cat) - Business cat is summoned when business jargon is used
 * [iangreenleaf/githubot](https://github.com/iangreenleaf/githubot) - Github API access, tailored for Hubot
 * [bearyinnovative/hubot-bearychat](https://github.com/bearyinnovative/hubot-bearychat) - BearyChat Adapter for Hubot
-* [flowdock/hubot-flowdock](https://github.com/flowdock/hubot-flowdock) - Flowdock adapter for Hubot chat bot *(archived)*
 * [miyagawa/hubot-standup](https://github.com/miyagawa/hubot-standup) - Agile style standup bot with hubot, ala tender
 * [naoya/hubot-sushiyuki](https://github.com/naoya/hubot-sushiyuki)
+* [flowdock/hubot-flowdock](https://github.com/flowdock/hubot-flowdock) - Flowdock adapter for Hubot chat bot *(archived)*
 * [samlambert/hubot-mysql-chatops](https://github.com/samlambert/hubot-mysql-chatops) - ChatOps for MySQL.
 * [sdslabs/jinora](https://github.com/sdslabs/jinora) - Slack webhook app to create anonymous public channels
 * [chen-ye/hubot-fb](https://github.com/chen-ye/hubot-fb) - A Hubot adapter for the Facebook Messenger Platform
@@ -1391,6 +1387,7 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [idealclover/Love-Gift](https://github.com/idealclover/Love-Gift) - 💌 A love gift for my ex-girlfriend. *(archived)*
 * [atom/fuzzaldrin](https://github.com/atom/fuzzaldrin) - Fuzzy filtering and string scoring *(archived)*
 * [ricardobeat/filr](https://github.com/ricardobeat/filr) - Store files in your Flickr account
+* [Mobomo-Archive/sketch.js](https://github.com/Mobomo-Archive/sketch.js) - A jQuery plugin for dead simple Canvas-based drawing. *(archived)*
 * [jeancroy/fuzz-aldrin-plus](https://github.com/jeancroy/fuzz-aldrin-plus) - Sublime text like fuzzy filtering - compatible with atom/fuzzaldrin
 * [crispymtn/linear-partition](https://github.com/crispymtn/linear-partition) - Linear partition in Coffeescript (Javascript)
 * [latentflip/violin](https://github.com/latentflip/violin) - Violin
@@ -1405,18 +1402,19 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [carrot/ship](https://github.com/carrot/ship) - ⛔️ currently unmaintained ⛔️
 * [diegoaraos/oculus-drone](https://github.com/diegoaraos/oculus-drone) - Oculus Rift + AR Drone 2.0 controller with live video feed and head-motion controller.
 * [Ysheep666/starry](https://github.com/Ysheep666/starry) - starry.so 完成一个故事
-* [msgflo/msgflo](https://github.com/msgflo/msgflo) - Distributed Flow-Based Programming via message queues
 * [technoweenie/nubnub](https://github.com/technoweenie/nubnub) - Node.js PubSubHubbub client/server implementation
+* [msgflo/msgflo](https://github.com/msgflo/msgflo) - Distributed Flow-Based Programming via message queues
 * [shesek/bitrated](https://github.com/shesek/bitrated) - Bitrated v1
 * [homebrewing/brauhausjs](https://github.com/homebrewing/brauhausjs) - A beer recipe calculator for homebrewing on servers and in browsers
 * [websecurify/node-vortex](https://github.com/websecurify/node-vortex) - *(archived)*
 * [stephan83/babar](https://github.com/stephan83/babar) - CLI bar charts for node.js
 * [hstove/electron-cookies](https://github.com/hstove/electron-cookies) - Adds support for cookies in Electron. Cookies are persisted through localStorage.
 * [tapquo/atoms](https://github.com/tapquo/atoms) - Atomic development
+* [endocat/stack-up.js](https://github.com/endocat/stack-up.js) - Create fixed width, variable height grid layouts.
 * [atom/fs-plus](https://github.com/atom/fs-plus) - node's fs module with some helpful additions *(archived)*
 * [nashby/jose-vs-oss](https://github.com/nashby/jose-vs-oss) - I'm here to help @josevalim fight Gihub issues
-* [qeda/qeda](https://github.com/qeda/qeda) - The tool for easy creating electronic component libraries
 * [gjtorikian/biscotto](https://github.com/gjtorikian/biscotto) - UNMAINTAINED. CoffeeScript API documentation tool that uses TomDoc notation. *(archived)*
+* [qeda/qeda](https://github.com/qeda/qeda) - The tool for easy creating electronic component libraries
 * [torontojs/torontojs.com](https://github.com/torontojs/torontojs.com) - The Website for TorontoJS
 * [lancejpollard/mint.js](https://github.com/lancejpollard/mint.js) - NO LONGER SUPPORTED
 * [axiomzen/Look-Alike](https://github.com/axiomzen/Look-Alike) - A simple-yet-powerful KD-tree library for NodeJS, with support for lightning-fast k-Nearest Neighbour queries.
@@ -1434,12 +1432,19 @@ A curated list of awesome CoffeeScript frameworks, libraries and software.
 * [sgentle/chip](https://github.com/sgentle/chip)
 * [NetLogo/Galapagos](https://github.com/NetLogo/Galapagos) - NetLogo model simulation visualizer (Beak) and the netlogoweb.org website 🐢
 * [chrmoritz/Troxel](https://github.com/chrmoritz/Troxel) - WebGL-based voxel viewer and editor
-* [hubot-archive/hubot-google-translate](https://github.com/hubot-archive/hubot-google-translate) - Allows Hubot to know many languages using Google Translate
 * [jgphilpott/polyslice](https://github.com/jgphilpott/polyslice) - Where three.js comes to life, slice your creations into reality!
 * [pbellon/tractatus-tree](https://github.com/pbellon/tractatus-tree) - Visualization of the Wittgenstein's tractatus logico-philosophicus *(archived)*
 * [tasuki/side-by-side](https://github.com/tasuki/side-by-side) - Visual comparison of different translations of itemized texts; e.g. poems, bibles, etc.
 * [ajacksified/hubot-plusplus](https://github.com/ajacksified/hubot-plusplus) - Welcome to Hubot, where the points don't matter
+* [fabianfiorotto/quick-query](https://github.com/fabianfiorotto/quick-query) - Do queries against your local databases
+* [fullstackers/socket.io-events](https://github.com/fullstackers/socket.io-events) - Power your socket.io apps with express like event routing.
+* [hubot-archive/hubot-google-hangouts](https://github.com/hubot-archive/hubot-google-hangouts) - /hangout me command for Hubot
+* [maximummeteor/computed-fields](https://github.com/maximummeteor/computed-fields) - Meteor package for automatic computation of field values in a collection
+* [samccone/marionette-behaviors](https://github.com/samccone/marionette-behaviors) - a collection of useful marionette behaviors
 * [shokai/hubot-rss-reader](https://github.com/shokai/hubot-rss-reader) - RSS Reader on Hubot
+* [yaml/yaml-reference-parser](https://github.com/yaml/yaml-reference-parser)
+* [hubot-archive/hubot-google-translate](https://github.com/hubot-archive/hubot-google-translate) - Allows Hubot to know many languages using Google Translate
+* [JoshCheek/atom-seeing-is-believing](https://github.com/JoshCheek/atom-seeing-is-believing) - Seeing is Believing integration for the Atom text editor.
 * [atom/atomdoc](https://github.com/atom/atomdoc) - Atom's documentation parser for JavaScript / CoffeeScript *(archived)*
 * [andrzejsliwa/coffeeapp](https://github.com/andrzejsliwa/coffeeapp) - not needed any more, couchdb is handling of coffeescript natively https://github.com/bdionne/couchdb/commit/972da5ab71af3eaeb939314a973398b6fe3235a9
 * [yusugomori/deeplearning.coffee](https://github.com/yusugomori/deeplearning.coffee) - Simple JavaScript (CoffeeScript) codes implementing deep learning
